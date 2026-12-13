@@ -1,0 +1,12 @@
+{
+  "name": "ship-it-webdev",
+  "description": "Ship websites and apps faster with Claude web dev skills for planning, building, code review, testing, debugging and safe releases.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/ship-it-webdev-claude-skills",
+  "repository": "https://github.com/threadali/ship-it-webdev-claude-skills",
+  "license": "MIT"
+}
