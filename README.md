@@ -1,6 +1,6 @@
-# Ship It · Claude Web Dev Skills
+# Ship It · Claude Web Dev Skills and Agents
 
-Ship websites and apps faster with Claude web dev skills for planning, building, code review, testing, debugging and safe releases.
+Ship websites and apps faster with Claude web dev skills and agents for planning, building, code review, testing, debugging and safe releases.
 
 Work in progress. Not ready to install yet.
 
