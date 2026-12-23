@@ -1,6 +1,6 @@
 ---
 name: feature-spec
-description: Turn a rough idea, a client request or a ticket into a one page feature spec with the problem, the users, what is in and out of scope, user stories, acceptance criteria you can test, edge cases and open questions with a recommended answer for each. Use when asked to write a spec, a PRD, requirements, user stories or acceptance criteria, to scope a feature, a website or an app, to plan before coding, or when a request is too vague to build safely. Load it before any build that touches more than one screen.
+description: Turn a rough idea, a client request or a ticket into a one page feature spec with the problem, the users, what is in and out of scope, user stories, acceptance criteria you can test, edge cases and open questions with a recommended answer for each. Use when asked to write a spec, a PRD, requirements, user stories or acceptance criteria, to scope a feature, a website or an app, to plan before coding or work spec first, or when a request is too vague to build safely. Load it before any build that touches more than one screen.
 metadata:
   version: 1.0.0
 ---

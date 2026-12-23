@@ -1,6 +1,6 @@
 ---
 name: deploy-and-rollback
-description: Deploy a website or web app to production safely and know how to undo it, with a preflight check of settings, secrets, migrations and backups, a written step order, a smoke test straight after, things to watch in the first hour and a rollback that is ready before you start. Includes a small script that compares the settings a project expects with the settings an environment has, by name only. Works for Vercel, Netlify, Cloudflare, a VPS, shared hosting, containers or any host. Use when asked to deploy, go to production, push live, set up a deploy process or CI/CD, check environment variables, plan a rollback, or when a deploy failed.
+description: Deploy a website or web app to production safely and know how to undo it, with a preflight check of settings, secrets, migrations and backups, a written step order, a smoke test straight after, things to watch in the first hour and a rollback that is ready before you start. Includes a small script that compares the settings a project expects with the settings an environment has, by name only. Works for Vercel, Netlify, Cloudflare, a VPS, shared hosting, containers or any host. Use when asked to deploy, go to production, push live, set up a deploy process, CI/CD or a GitHub Actions pipeline, check environment variables, plan a rollback, or when a deploy failed.
 metadata:
   version: 1.0.0
 ---

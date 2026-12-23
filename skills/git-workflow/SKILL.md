@@ -1,6 +1,6 @@
 ---
 name: git-workflow
-description: Keep git history clean and work safe, with small commits that each do one thing, clear commit messages, short lived branches, pull requests that are easy to review, and safe ways to split a messy working tree, resolve merge conflicts, undo a mistake or recover lost work without destroying anything. Use when asked to commit, write a commit message, create a branch or a pull request, write a PR description, rebase or merge, fix a merge conflict, undo or revert a commit, clean up history, or recover work after a bad reset.
+description: Keep git history clean and work safe, with small commits that each do one thing, clear commit messages (Conventional Commits where the project uses them), short lived branches, pull requests that are easy to review, and safe ways to split a messy working tree, resolve merge conflicts, undo a mistake or recover lost work without destroying anything. Use when asked to commit, write a commit message, create a branch or a pull request, write a PR description, rebase or merge, fix a merge conflict, undo or revert a commit, clean up history, or recover work after a bad reset.
 metadata:
   version: 1.0.0
 ---

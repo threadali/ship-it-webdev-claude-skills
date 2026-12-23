@@ -1,6 +1,6 @@
 ---
 name: pull-request-review
-description: Review a pull request, a diff, a branch or a file the way a careful senior developer would, checking that it does what was asked, then correctness, security, data safety, performance, tests and readability, and returning findings ranked as must fix, should fix or small note, each with the file and line, a concrete failure case and a suggested fix. Use when asked for a code review, to review a PR or my changes, to check code before merging, to audit AI written code, to find bugs in a diff, or to give feedback on someone's code.
+description: Review a pull request, a diff, a branch or a file the way a careful senior developer would, checking that it does what was asked, then correctness, security, data safety, performance, tests and readability, and returning findings ranked as must fix, should fix or small note, each with the file and line, a concrete failure case and a suggested fix. Use when asked for a code review, to review a PR or my changes, to check code before merging, to audit AI written code, to find bugs or security holes in a diff, or to give feedback on someone's code. Load it for every review, even a diff of a few lines, because short changes hide the worst bugs.
 metadata:
   version: 1.0.0
 ---

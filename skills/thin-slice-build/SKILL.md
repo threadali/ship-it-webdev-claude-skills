@@ -1,6 +1,6 @@
 ---
 name: thin-slice-build
-description: Build a feature, a website or a whole app in thin working slices, starting with a walking skeleton where every screen and step works at a basic level with fakes behind adapters for outside services, then deepening one slice at a time with a check and a commit after each. Use when asked to build, implement or scaffold a feature, an MVP, a prototype or a new project, to start coding from a plan, or whenever a change touches more than one file. Also use when a build has grown large with nothing working yet.
+description: Build a feature, a website or a whole app in thin vertical slices that each work, starting with a walking skeleton where every screen and step works at a basic level with fakes behind adapters for outside services, then deepening one slice at a time with a check and a commit after each. Use when asked to build, implement or scaffold a feature, an MVP, a prototype or a new project, to start coding from a plan, or whenever a change touches more than one file. Also use when a build has grown large with nothing working yet.
 metadata:
   version: 1.0.0
 ---

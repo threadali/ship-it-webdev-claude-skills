@@ -1,6 +1,6 @@
 ---
 name: database-migration
-description: Change a live database schema without downtime or lost data, using expand then contract steps for renames and type changes, backfills in batches, indexes built without locking, a tested way back for every step and the right order between the migration and the code deploy. Works with PostgreSQL, MySQL, SQLite and the migration tools of Django, Rails, Laravel, Prisma, Drizzle, Alembic or plain SQL. Use when asked to add, rename, drop or change a column or table, write or review a migration, backfill data, add an index or constraint to a big table, or fix a migration that failed.
+description: Change a live database schema with zero downtime and no lost data, using expand then contract steps for renames and type changes, backfills in batches, indexes built without locking, a tested way back for every step and the right order between the migration and the code deploy. Works with PostgreSQL, MySQL, SQLite and the migration tools of Django, Rails, Laravel, Prisma, Drizzle, Alembic or plain SQL. Use when asked to add, rename, drop or change a column or table, write or review a migration, backfill data, add an index or constraint to a big table, or fix a migration that failed.
 metadata:
   version: 1.0.0
 ---

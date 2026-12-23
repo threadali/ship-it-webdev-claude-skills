@@ -1,6 +1,6 @@
 ---
 name: debug-and-fix
-description: Find the real cause of a bug and fix it once, by reproducing it, reading the full error, narrowing where it starts, testing one hypothesis at a time, fixing the cause and not the symptom, and adding a test that fails without the fix. Covers errors and stack traces, wrong output, broken pages, failing tests, flaky tests, bugs that only happen in production and things that worked yesterday. Use when asked to debug, fix a bug or an error, find out why something is not working, read a stack trace or logs, fix a failing or flaky test, or when a first fix did not hold.
+description: Find the root cause of a bug and fix it once with systematic debugging, by reproducing it, reading the full error, narrowing where it starts, testing one hypothesis at a time, fixing the cause and not the symptom, and adding a test that fails without the fix. Covers errors and stack traces, wrong output, broken pages, failing tests, flaky tests, bugs that only happen in production and things that worked yesterday. Use when asked to debug, fix a bug or an error, find out why something is not working, read a stack trace or logs, fix a failing or flaky test, or when a first fix did not hold.
 metadata:
   version: 1.0.0
 ---
