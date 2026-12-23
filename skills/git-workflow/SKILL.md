@@ -9,7 +9,7 @@ metadata:
 
 History is a tool. Small, honest commits make review quick, make bugs easy to trace and make any mistake cheap to undo. This skill keeps commits that way and gets you out of the common git tangles without losing work.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) works. Commit after every working step, because a session or a power cut can end at any moment.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) works. Commit after every working step, because a session or a power cut can end at any moment.
 
 ## Before you start (restate in three lines)
 1. What you are about to do in git and why.

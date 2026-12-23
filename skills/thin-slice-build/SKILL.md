@@ -9,7 +9,7 @@ metadata:
 
 Big changes that only work at the end rarely work at the end. This skill keeps the app running the whole way through. You always have something that can be opened, tried and shown, and no step can lose more than an hour of work.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) builds its own web apps. Complete thin skeleton first, then depth one feature at a time.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) builds its own web apps. Complete thin skeleton first, then depth one feature at a time.
 
 ## Before you start (restate in four lines)
 1. The goal and the spec or plan it comes from.

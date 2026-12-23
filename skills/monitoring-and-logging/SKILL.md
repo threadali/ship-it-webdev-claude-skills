@@ -9,7 +9,7 @@ metadata:
 
 A site without monitoring is checked by its customers. This skill sets up the smallest watch that catches real trouble. One uptime check, one place where errors land, logs you can search by request and a handful of alerts that each mean something.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) watches client sites and its own apps after launch. Alert on what the visitor feels, and give every alert a first move.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) watches client sites and its own apps after launch. Alert on what the visitor feels, and give every alert a first move.
 
 ## Before you start (restate in four lines)
 1. What the site must do to earn its keep. The pages and actions that cost money when they break.

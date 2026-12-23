@@ -9,7 +9,7 @@ metadata:
 
 "Done" means a person can use it. It does not mean the code was written, and it does not mean the tests are green. This skill is the last step of every task. It replaces confidence with evidence.
 
-**Source.** Built from a rule the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) works by. Never report done on tests alone.
+**Source.** Built from a rule Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) works by. Never report done on tests alone.
 
 ## Before you start (restate in three lines)
 1. What was asked for, in the requester's words.

@@ -9,7 +9,7 @@ metadata:
 
 Most architecture mistakes are not wrong choices. They are choices nobody wrote down, made for needs the project never had. This skill picks the plainest option that meets the real needs and leaves a record the next developer can follow.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) chooses stacks for client sites and its own products.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) chooses stacks for client sites and its own products.
 
 ## Before you start (restate in five lines)
 1. The decision to make, as a question.

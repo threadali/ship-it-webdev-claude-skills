@@ -9,7 +9,7 @@ metadata:
 
 Launch day is when small leftovers do the most damage. A noindex tag carried over from staging, a form that emails nobody, old addresses that lead nowhere. This skill checks the things that quietly cost traffic and leads, before the launch and again after.
 
-**Source.** Built from the launch checks the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs on client sites. We are an SEO agency, so the search side of a launch gets the same care as the code.
+**Source.** Built from the launch checks Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs on client sites. We are an SEO agency, so the search side of a launch gets the same care as the code.
 
 ## Before you start (restate in four lines)
 1. What is launching. A new site, a redesign on the same domain, a move to a new domain or platform.

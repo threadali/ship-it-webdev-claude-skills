@@ -9,7 +9,7 @@ metadata:
 
 Tests exist so you can change code without fear. A suite earns that trust when it fails for real bugs and stays quiet otherwise. This skill picks the few tests that buy the most confidence and writes them so they keep working as the code changes.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) tests its own web apps. Tests run on fakes, and passing tests alone never count as done.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) tests its own web apps. Tests run on fakes, and passing tests alone never count as done.
 
 ## Before you start (restate in four lines)
 1. What is being tested. A new feature, a bug fix, old code with no tests.

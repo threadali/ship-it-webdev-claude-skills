@@ -9,7 +9,7 @@ metadata:
 
 Most rework comes from building the wrong thing well. This skill turns a loose request into one page that a developer can build from and a client can say yes or no to, before a line of code is written.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) plans client websites and its own web apps.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) plans client websites and its own web apps.
 
 ## Before you start (restate in five lines)
 1. Who asked and what they said, in their words.

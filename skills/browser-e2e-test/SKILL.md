@@ -9,7 +9,7 @@ metadata:
 
 Unit tests cannot tell you that the button is hidden behind the cookie banner. Only a browser can. This skill drives the real app the way a person would and brings back evidence you can look at.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) checks its work. Start the app the way the owner would, do one real action and read a screenshot.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) checks its work. Start the app the way the owner would, do one real action and read a screenshot.
 
 ## Before you start (restate in four lines)
 1. The app, how it starts and the address it runs on.

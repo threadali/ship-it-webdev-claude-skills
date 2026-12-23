@@ -9,7 +9,7 @@ metadata:
 
 A release is a promise that this exact set of changes is safe to run. This skill makes the promise checkable. Every release gets a version that means something, notes people can read and a way back.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) ships updates to its own web apps and to client sites.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) ships updates to its own web apps and to client sites.
 
 ## Before you start (restate in four lines)
 1. What is going out. The commits or pull requests since the last release.

@@ -9,7 +9,7 @@ metadata:
 
 A refactor is finished when the code is easier to work with and nobody who uses the product can tell anything happened. This skill gets there in steps small enough that each one can be checked and undone.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) improves code that is already live for clients.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) improves code that is already live for clients.
 
 ## Before you start (restate in four lines)
 1. What is hard today and what should be easier afterwards. A refactor needs a reason.

@@ -9,7 +9,7 @@ metadata:
 
 Code is easy to change next month. Data is not. A schema that lets bad rows in will collect them for years, and a missing index only shows once the table is big enough to hurt. This skill designs the tables from the questions the app must answer, and it fixes slow queries from the query plan and not from a hunch.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) models data for client sites and its own apps. The database guards the rules, and no index is added without a query that needs it.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) models data for client sites and its own apps. The database guards the rules, and no index is added without a query that needs it.
 
 ## Before you start (restate in four lines)
 1. The real things the app keeps track of, in the business's own words. Customers, orders, bookings, pages.

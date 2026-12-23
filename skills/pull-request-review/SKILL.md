@@ -9,7 +9,7 @@ metadata:
 
 A review earns its keep by catching what the author could not see, and by being specific enough to act on. This skill reads a change in a fixed order and reports only findings it can back with a failure case.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) reviews code before it reaches a client site.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) reviews code before it reaches a client site.
 
 ## Before you start (restate in three lines)
 1. What the change is meant to do. The ticket, the spec or the author's description.

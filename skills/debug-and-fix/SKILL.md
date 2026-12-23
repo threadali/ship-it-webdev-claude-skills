@@ -9,7 +9,7 @@ metadata:
 
 Guessing feels fast and is slow. Each guess that does not work leaves the code a little more confused. This skill finds the cause before changing anything, so the fix is small and the bug stays gone.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) handles bugs on client sites and its own apps. Reproduce it with a test first, then make the test pass.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) handles bugs on client sites and its own apps. Reproduce it with a test first, then make the test pass.
 
 ## Before you start (restate in four lines)
 1. What happens, in the reporter's words, with the exact error text.

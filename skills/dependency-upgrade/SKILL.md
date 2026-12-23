@@ -9,7 +9,7 @@ metadata:
 
 Old packages are a slow leak. Each month of waiting makes the next update bigger and the security notice more urgent. This skill updates in small steps that can each be undone, so a break points at one package and not at forty.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) keeps client sites and its own apps current. One risky change per commit, and the app is opened after every step.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) keeps client sites and its own apps current. One risky change per commit, and the app is opened after every step.
 
 ## Before you start (restate in four lines)
 1. The package manager and the lockfile, read from the repository.

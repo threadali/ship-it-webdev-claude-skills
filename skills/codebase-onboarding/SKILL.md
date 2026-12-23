@@ -9,7 +9,7 @@ metadata:
 
 Changing code you do not understand is how small jobs become long ones. This skill spends a short, fixed amount of time building a map, so that the first change is made in the right file for the right reason.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) takes over websites and apps that other people built.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) takes over websites and apps that other people built.
 
 ## Before you start (restate in three lines)
 1. Why you are here. The change, the bug or the takeover.

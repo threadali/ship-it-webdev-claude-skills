@@ -9,7 +9,7 @@ metadata:
 
 A screen is done when it survives real people. Slow connections, empty accounts, long names, wrong input, a phone held in one hand. This skill builds the states and sizes that a quick build skips and that users hit on day one.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) builds client sites and the screens of its own products.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) builds client sites and the screens of its own products.
 
 ## Before you start (restate in four lines)
 1. The screen and the one job the user came to do on it.

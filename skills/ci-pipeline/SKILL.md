@@ -9,7 +9,7 @@ metadata:
 
 A pipeline is the one reviewer that never gets tired. It only helps when it is fast enough that nobody skips it and strict enough that a red run really blocks the merge. This skill builds that pipeline in small steps and checks the workflow file for the mistakes that leak secrets or burn build minutes.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) guards client sites and its own apps. The same commands run on a laptop and in the pipeline, and a person approves every production deploy.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) guards client sites and its own apps. The same commands run on a laptop and in the pipeline, and a person approves every production deploy.
 
 ## Before you start (restate in four lines)
 1. The stack and the package manager, read from the repository and not guessed.

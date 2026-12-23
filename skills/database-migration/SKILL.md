@@ -9,7 +9,7 @@ metadata:
 
 Code can be rolled back in a minute. Data cannot. This skill treats every schema change as a small release of its own, with steps that old and new code can both live with and a way back that was actually tried.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) changes the databases behind its live web apps.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) changes the databases behind its live web apps.
 
 ## Before you start (restate in five lines)
 1. The change wanted, in plain words.

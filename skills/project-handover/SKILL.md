@@ -9,7 +9,7 @@ metadata:
 
 A project is only as good as the next person's first hour with it. This skill writes the few documents that make that hour work, from the code as it really is, and tests them by following them.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) hands sites to clients and keeps its own projects resumable. Every repository keeps a short owner's test guide and a progress file that are updated with the work.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) hands sites to clients and keeps its own projects resumable. Every repository keeps a short owner's test guide and a progress file that are updated with the work.
 
 ## Before you start (restate in three lines)
 1. Who receives this. A client who will use it, a developer who will change it, or yourself next week.

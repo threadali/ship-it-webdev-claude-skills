@@ -9,7 +9,7 @@ metadata:
 
 Server code fails in the cases nobody typed into the demo. The same request twice, a missing field, another customer's identifier, a timeout halfway through. This skill builds each handler in the same order so those cases are covered every time.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) builds the server side of its own web apps.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) builds the server side of its own web apps.
 
 ## Before you start (restate in four lines)
 1. What the handler does, who calls it and what it returns.

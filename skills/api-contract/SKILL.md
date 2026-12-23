@@ -9,7 +9,7 @@ metadata:
 
 When the two sides of an app agree on the data first, they can build at the same time and meet in the middle. This skill writes that agreement so it is consistent, hard to misuse and safe to change later.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) builds web apps where the screens and the server are built side by side.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) builds web apps where the screens and the server are built side by side.
 
 ## Before you start (restate in four lines)
 1. Who calls the API. Your own frontend, a mobile app, partners, the public.

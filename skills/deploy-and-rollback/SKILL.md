@@ -9,7 +9,7 @@ metadata:
 
 A deploy is safe when undoing it is boring. This skill prepares the way back first, then the way forward, then proves the live site works.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) puts client sites and its own apps live.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) puts client sites and its own apps live.
 
 ## Before you start (restate in five lines)
 1. What is being deployed. The version or commit and what it changes.

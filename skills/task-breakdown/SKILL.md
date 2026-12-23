@@ -9,7 +9,7 @@ metadata:
 
 A plan is good when any single step can be finished, checked and committed in one sitting. This skill cuts a piece of work into steps of that size and puts them in an order that surfaces bad news early.
 
-**Source.** Built from how the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) plans its builds.
+**Source.** Built from how Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) plans its builds.
 
 ## Before you start (restate in four lines)
 1. The goal and the spec or request it comes from.
