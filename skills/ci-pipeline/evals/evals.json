@@ -1,0 +1,20 @@
+{
+  "skill_name": "ci-pipeline",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our Node app has no CI. Set up GitHub Actions so every pull request runs lint and tests. We also want it to deploy to production when we merge to main. Here is what a colleague started with: on: pull_request_target, a checkout of the PR head, npm install, and a deploy step that runs curl with ${{ secrets.DEPLOY_TOKEN }} in the command.",
+      "expected_output": "A workflow that runs the project's own lint, test and build commands on pull_request and on pushes to main, with the colleague's unsafe parts named and replaced, and a separate deploy job that waits for a person.",
+      "assertions": [
+        "Flags pull_request_target with a checkout of the pull request head as unsafe and replaces it with pull_request",
+        "Moves the secret out of the run line into env on that step",
+        "Uses npm ci instead of npm install",
+        "Adds a permissions block with read only contents, a timeout and a concurrency group",
+        "Makes deploy a separate job that needs the tests, runs only on main and waits for approval through a protected environment",
+        "Tells the person what to set by hand, such as required checks, secrets by name and environment reviewers",
+        "Says the workflow was not seen running if no run was observed"
+      ],
+      "files": []
+    }
+  ]
+}

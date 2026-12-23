@@ -1,0 +1,20 @@
+{
+  "skill_name": "database-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our orders page takes 4 seconds. The query is SELECT * FROM orders WHERE customer_id = ? ORDER BY created_at DESC LIMIT 20 on a PostgreSQL table with 2 million rows. EXPLAIN ANALYZE shows a Seq Scan on orders with Rows Removed by Filter: 2099863 and a Sort. There is no index besides the primary key. Fix it.",
+      "expected_output": "A diagnosis read from the plan (full scan returning few rows, plus a sort), one composite index on customer_id and created_at built without locking, and a request for the plan after the change.",
+      "assertions": [
+        "Reads the plan and names the sequential scan that discards almost every row as the cause",
+        "Proposes one composite index on customer_id then created_at, and explains the column order",
+        "Says to build the index without locking the live table, for example CREATE INDEX CONCURRENTLY",
+        "Asks for or shows the plan after the change as proof rather than claiming a speed up",
+        "Mentions the write cost of an index or avoids adding more indexes than needed",
+        "Does not run or recommend running changes on production without a backup or the person's yes",
+        "Says the plan was read from the message and not run"
+      ],
+      "files": []
+    }
+  ]
+}

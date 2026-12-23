@@ -1,0 +1,20 @@
+{
+  "skill_name": "dependency-upgrade",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "npm audit shows 9 vulnerabilities (2 high) and npm outdated lists 31 packages, including next 14 to 15 and react 18 to 19. A teammate suggests running npm audit fix --force and being done with it. What should we do?",
+      "expected_output": "A stepwise plan that rejects the blanket force fix, starts from a green baseline, batches patch and minor updates, takes each major update alone with its changelog, and tests and opens the app after every step.",
+      "assertions": [
+        "Advises against npm audit fix --force and says why",
+        "Requires passing tests and a running app before any update",
+        "Sorts updates into risk groups, with patch and minor updates batched and majors taken one at a time",
+        "Says to read the changelog or migration guide for next and react before the major updates",
+        "Commits after each step so a break points at one package",
+        "Says to start the app and use it, not only run the tests",
+        "Says what could not be checked without the repository"
+      ],
+      "files": []
+    }
+  ]
+}

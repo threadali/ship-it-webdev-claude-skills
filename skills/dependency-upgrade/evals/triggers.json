@@ -1,0 +1,24 @@
+{
+  "skill_name": "dependency-upgrade",
+  "should_trigger": [
+    "update all our npm packages",
+    "npm audit shows 14 vulnerabilities, fix them",
+    "upgrade this project from Node 18 to 22",
+    "Dependabot opened twelve pull requests, how should I handle them",
+    "bump Django to the latest version"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "rewrite this old jQuery code in React",
+      "goes_to": "safe-refactor"
+    },
+    {
+      "phrase": "npm install fails in CI but works locally",
+      "goes_to": "ci-pipeline"
+    },
+    {
+      "phrase": "should we add a library for dates or write it ourselves",
+      "goes_to": "architecture-decision"
+    }
+  ]
+}

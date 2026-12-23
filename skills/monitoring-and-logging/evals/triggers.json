@@ -1,0 +1,24 @@
+{
+  "skill_name": "monitoring-and-logging",
+  "should_trigger": [
+    "add uptime monitoring to the site",
+    "set up Sentry for this app",
+    "here is our nginx access log, what is going wrong",
+    "we get too many alerts and ignore them all",
+    "add a health check endpoint"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "the site is down right now",
+      "goes_to": "production-incident"
+    },
+    {
+      "phrase": "find the cause of this error in the stack trace",
+      "goes_to": "debug-and-fix"
+    },
+    {
+      "phrase": "set up GA4 conversion tracking",
+      "goes_to": "none"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "skill_name": "monitoring-and-logging",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We launched a small online shop last month. Yesterday checkout was broken for three hours and we only found out from a customer email. We have no monitoring at all. What should we set up? We are two people and do not want to be paged at night for nothing.",
+      "expected_output": "A small monitoring plan: outside uptime checks on the pages that earn money, a health endpoint, error tracking, useful logs and a short list of symptom alerts that each have a threshold, an owner and a first move.",
+      "assertions": [
+        "Starts from the few things that must work, including checkout",
+        "Recommends an outside uptime check that looks for a 200 and a piece of expected text",
+        "Recommends a health endpoint and an error tracker tagged with the release",
+        "Proposes a small number of alerts on symptoms, each with a threshold and a first move, and warns against noisy alerts",
+        "Says what never to log, such as passwords, tokens and card numbers",
+        "Asks for a yes before signing up for a paid service or installing an agent",
+        "Says each alert should be triggered once as a test"
+      ],
+      "files": []
+    }
+  ]
+}

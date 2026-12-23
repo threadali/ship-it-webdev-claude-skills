@@ -1,0 +1,24 @@
+{
+  "skill_name": "ci-pipeline",
+  "should_trigger": [
+    "set up GitHub Actions so tests run on every pull request",
+    "our CI takes 25 minutes, make it faster",
+    "the pipeline fails but everything passes on my machine",
+    "write a workflow that lints, tests and builds this Node app",
+    "is this GitHub Actions workflow safe, it uses pull_request_target"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "deploy this to production now",
+      "goes_to": "deploy-and-rollback"
+    },
+    {
+      "phrase": "which tests should we write for checkout",
+      "goes_to": "test-strategy"
+    },
+    {
+      "phrase": "write a commit message for these changes",
+      "goes_to": "git-workflow"
+    }
+  ]
+}
