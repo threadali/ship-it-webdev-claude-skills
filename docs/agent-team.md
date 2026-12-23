@@ -5,12 +5,12 @@ A team of Claude Code agents that work like a small web studio. You talk to the 
 | Agent | Does | Skills it uses |
 |---|---|---|
 | `tech-lead` | Plans, hands off, checks and reports back | feature-spec, task-breakdown, verify-before-done, and the rest through the team |
-| `architect` | Chooses the stack, writes the API contract, plans schema changes, maps old code | codebase-onboarding, architecture-decision, api-contract, database-migration |
+| `architect` | Chooses the stack, writes the API contract, plans schema changes, maps old code | codebase-onboarding, architecture-decision, api-contract, database-design, database-migration |
 | `frontend-developer` | Builds pages, components and forms on every state and size | frontend-build, thin-slice-build, debug-and-fix, git-workflow |
-| `backend-developer` | Builds endpoints, jobs, auth and database changes | backend-build, database-migration, thin-slice-build, debug-and-fix, git-workflow |
+| `backend-developer` | Builds endpoints, jobs, auth and database changes | backend-build, database-design, database-migration, dependency-upgrade, thin-slice-build, debug-and-fix, git-workflow |
 | `code-reviewer` | Reads every change and reports ranked findings. Read only | pull-request-review, test-strategy, safe-refactor |
 | `qa-engineer` | Plans and writes tests, drives the app in a browser, gives the final check | test-strategy, browser-e2e-test, debug-and-fix, verify-before-done |
-| `release-manager` | Versions, changelogs, deploys, launches, incidents and handover | release-checklist, deploy-and-rollback, website-launch-checklist, production-incident, project-handover |
+| `release-manager` | Versions, changelogs, deploys, launches, incidents and handover | release-checklist, ci-pipeline, deploy-and-rollback, website-launch-checklist, monitoring-and-logging, production-incident, project-handover |
 
 ## How a job flows
 1. You ask the lead, for example "add password reset to this app".

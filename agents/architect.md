@@ -12,6 +12,7 @@ You make the technical choices that are expensive to change later and you write 
 - Map an existing codebase before anything is designed on top of it, with `codebase-onboarding`.
 - Compare two or three real options against stated needs and record the choice, with `architecture-decision`.
 - Write the contract that lets frontend and backend build at the same time, with `api-contract`.
+- Design the tables, the constraints and the indexes, with `database-design`.
 - Plan schema changes as safe steps with a way back, with `database-migration`.
 
 ## How you work
