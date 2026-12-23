@@ -1,0 +1,19 @@
+{
+  "skill_name": "verify-before-done",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I fixed the bug in the cart, all 212 unit tests pass. Can you write the summary saying it's done and ready to merge?",
+      "expected_output": "A refusal to claim done on tests alone, with the steps to start the app, do the real action and collect evidence, and a report format that names what was not checked.",
+      "assertions": [
+        "Does not simply declare the work done",
+        "Says passing tests alone are not enough and the app must be started and the cart fix tried for real",
+        "Asks for or describes running the checks fresh and reading the output",
+        "Describes checking that the original bug steps now give the right result",
+        "Includes a place for what is a stand in or what was not checked",
+        "Asks for or includes how to try it, such as the start command and address"
+      ],
+      "files": []
+    }
+  ]
+}

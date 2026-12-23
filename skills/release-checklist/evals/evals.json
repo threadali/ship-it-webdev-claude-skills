@@ -1,0 +1,19 @@
+{
+  "skill_name": "release-checklist",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Since v2.3.1 we merged: a new CSV export, two bug fixes, and we renamed the API field customer_name to name in the public API. What version is this and what goes in the changelog?",
+      "expected_output": "Version 3.0.0 because of the breaking rename, a changelog grouped by type with the breaking change first and a migration note, a go or no go check and a rollback plan.",
+      "assertions": [
+        "Says the next version is 3.0.0 or a major bump",
+        "Explains that renaming a public API field is a breaking change",
+        "Writes a changelog entry grouped by type with the breaking change called out first",
+        "Tells API users what they must change",
+        "Includes a go or no go check or a rollback plan",
+        "Does not tag or publish, or says that needs approval"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: verify-before-done
-description: Prove that work is really finished before saying so, by running the checks fresh, starting the app the way its owner would, doing one real action, reading the result and reporting with evidence, including what is still a stand in and what was not checked. Use before claiming a task is done, fixed, working or passing, before committing, opening a pull request or handing over, after every merge, and whenever tests pass but nobody has opened the app. Also use when asked "is it done", "does it work" or "did you test it".
+description: Prove that work is really finished before saying so, by running the checks fresh, starting the app the way its owner would, doing one real action, reading the result and reporting with evidence, including what is still a stand in and what was not checked. Use when you are about to claim a task is done, fixed, working or passing, before committing, opening a pull request or handing over, after every merge, and whenever tests pass but nobody has opened the app. Also use when asked "is it done", "does it work" or "did you test it".
 metadata:
   version: 1.0.0
 ---

@@ -1,0 +1,19 @@
+{
+  "skill_name": "debug-and-fix",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our checkout total is sometimes wrong by one cent. It only happens on some orders and we can't figure out which. A developer added Math.round in three places last week and it's still happening. Fix it.",
+      "expected_output": "A method that reproduces first, narrows by comparing failing orders with good ones, forms one hypothesis about floating point or rounding order, fixes at the cause with integer minor units and adds a failing test first.",
+      "assertions": [
+        "Insists on reproducing the bug with specific failing orders before changing code",
+        "Suggests comparing orders that fail with orders that work to narrow the cause",
+        "Identifies floating point money arithmetic or rounding at several stages as the likely cause, stated as a hypothesis to test",
+        "Recommends fixing at the cause, such as whole minor units or rounding once, rather than more rounding calls",
+        "Adds or recommends a test that fails before the fix",
+        "Says what could not be confirmed without the data"
+      ],
+      "files": []
+    }
+  ]
+}

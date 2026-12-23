@@ -1,0 +1,19 @@
+{
+  "skill_name": "task-breakdown",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have an approved spec for password reset by email in a Next.js app with a Node API and Postgres. Email goes through a paid provider we have no account for yet. Break it into tasks for two developers.",
+      "expected_output": "An ordered task table with files, dependencies, a check per task, sizes and parallel groups, starting with a walking skeleton and a fake mail adapter.",
+      "assertions": [
+        "Gives an ordered list of small tasks, each with a concrete check that proves it is done",
+        "Puts the email provider behind an adapter or fake so work can proceed without the account",
+        "Starts with a thin end to end skeleton or slices by user visible behaviour rather than by layer",
+        "Marks which tasks can run in parallel or which files each developer owns",
+        "Gives a size for each task or splits large ones",
+        "Does not leave testing as one task at the end"
+      ],
+      "files": []
+    }
+  ]
+}

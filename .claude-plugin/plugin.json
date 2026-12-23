@@ -1,12 +1,13 @@
 {
   "name": "ship-it-webdev",
-  "description": "Ship websites and apps faster with Claude web dev skills and agents for planning, building, code review, testing, debugging and safe releases.",
-  "version": "0.1.0",
+  "description": "Claude web development skills and agents that take a website or web app from idea to live. 21 skills and 7 agents for feature specs, task breakdown, API design, frontend and backend builds, database migrations, code review, debugging, testing with Playwright, releases, deploys, website launch checks and incident response. Install once and ask Claude Code in plain words.",
+  "version": "0.2.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "homepage": "https://github.com/threadali/ship-it-webdev-claude-skills",
   "repository": "https://github.com/threadali/ship-it-webdev-claude-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["web development", "claude skills", "claude code", "code review", "debugging", "testing", "playwright", "end to end testing", "tdd", "spec driven development", "api design", "database migration", "refactoring", "git workflow", "release management", "changelog", "deployment", "rollback", "website launch checklist", "incident response"]
 }

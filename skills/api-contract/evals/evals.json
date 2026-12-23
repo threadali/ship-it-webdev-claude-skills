@@ -1,0 +1,19 @@
+{
+  "skill_name": "api-contract",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design the API for a simple invoicing app: customers, invoices with line items, and marking an invoice as paid. A React frontend and later a mobile app will call it.",
+      "expected_output": "A contract with shared rules, an endpoint table, request and response shapes, one error format, pagination, auth per endpoint and idempotency for payment.",
+      "assertions": [
+        "Lists endpoints with method, path and status codes",
+        "Defines one error format used by every endpoint",
+        "Paginates list endpoints with a stated limit",
+        "States that every read and write checks the caller may access that specific record",
+        "Makes the mark as paid or payment call safe to repeat, for example with an idempotency key",
+        "Gives at least one example request or response, or a failure example"
+      ],
+      "files": []
+    }
+  ]
+}

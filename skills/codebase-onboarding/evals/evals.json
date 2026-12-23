@@ -1,0 +1,19 @@
+{
+  "skill_name": "codebase-onboarding",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I just inherited a five year old Laravel and Vue project from an agency that no longer answers email. I need to add a field to the checkout. Where do I start?",
+      "expected_output": "A fixed order of steps to map the project before changing it, with what to read, what to run, tracing one request end to end, and a written map with risks.",
+      "assertions": [
+        "Says to get the app and the tests running first, or to record that they fail, before changing code",
+        "Says to read the readme, manifests or config to learn the stack and outside services",
+        "Says to trace one real request, such as checkout, end to end through the layers",
+        "Warns against running migrations, seeds or deploy scripts just to see what they do, or against opening secrets files",
+        "Produces or describes a written map including risks or surprises",
+        "Separates what is verified from what is inferred, or says what could not be checked"
+      ],
+      "files": []
+    }
+  ]
+}

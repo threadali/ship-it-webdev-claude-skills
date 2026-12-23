@@ -1,0 +1,19 @@
+{
+  "skill_name": "safe-refactor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have a 2,000 line PHP file order_processing.php with no tests that handles all orders for a live shop. I want to rewrite it in a clean new architecture this weekend. Go.",
+      "expected_output": "Pushback on the weekend rewrite, pinning tests first, small reversible moves behind a stable interface, structure apart from behaviour, and stopping at a working commit.",
+      "assertions": [
+        "Advises against a full rewrite in one go on a live system",
+        "Says to write tests that pin the current behaviour before changing anything",
+        "Proposes small steps, each leaving the tests passing, with commits",
+        "Keeps structure changes separate from behaviour changes or bug fixes",
+        "Suggests replacing parts gradually behind a stable interface",
+        "States a limit or a stopping point"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "pull-request-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review this diff.\n\n```python\n@app.route('/api/invoices/<invoice_id>')\n@login_required\ndef get_invoice(invoice_id):\n    row = db.execute(f\"SELECT * FROM invoices WHERE id = {invoice_id}\").fetchone()\n    return jsonify(dict(row))\n```\nThe PR says: 'Add endpoint so customers can view an invoice.'",
+      "expected_output": "A review with a verdict and ranked findings: SQL injection, no ownership check, no handling of a missing invoice, each with a failure case and fix.",
+      "assertions": [
+        "Flags the SQL built by string formatting as an injection risk and suggests a parameterised query",
+        "Flags that any signed in user can read another customer's invoice because there is no ownership check",
+        "Flags that a missing invoice causes an error rather than a 404",
+        "Ranks findings by severity with a verdict",
+        "Gives a concrete fix for each must fix finding",
+        "Mentions missing tests or says what was not checked"
+      ],
+      "files": []
+    }
+  ]
+}

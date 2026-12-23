@@ -1,0 +1,19 @@
+{
+  "skill_name": "thin-slice-build",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build me a small web app where gym members can book classes. It needs sign up, a class timetable, booking, and payment by card. Start now.",
+      "expected_output": "A plan and first steps that build a walking skeleton of every screen with a fake payment adapter, then deepen one slice at a time with a check and a commit after each.",
+      "assertions": [
+        "Restates the brief or states its reading of the request before building",
+        "Starts with a skeleton where every screen or step exists at a basic level",
+        "Puts card payment behind an adapter with a fake so the app runs with no account or spend",
+        "Works in small slices, each with a check and a commit",
+        "Says what is a stand in or fake in what was built",
+        "Does not add features that were not asked for"
+      ],
+      "files": []
+    }
+  ]
+}

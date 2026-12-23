@@ -1,0 +1,19 @@
+{
+  "skill_name": "database-migration",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We need to rename the column users.fullname to users.display_name in our production Postgres. The table has 4 million rows and the app deploys with rolling restarts. Give me the migration.",
+      "expected_output": "An expand and contract plan over several releases with dual writes, a batched backfill, a way back for each step and a final drop after a backup.",
+      "assertions": [
+        "Does not do a plain single step rename on the live table",
+        "Describes adding the new column, writing to both, backfilling, switching reads, then dropping the old column",
+        "Backfills in batches rather than one large update",
+        "Gives a way back for the steps or says each release can be rolled back",
+        "Requires a backup or the owner's confirmation before the final drop",
+        "Explains the order between the migration and the code deploy"
+      ],
+      "files": []
+    }
+  ]
+}

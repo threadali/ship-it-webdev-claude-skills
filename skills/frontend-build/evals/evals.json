@@ -1,0 +1,19 @@
+{
+  "skill_name": "frontend-build",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a React component for a customer list page. It fetches /api/customers and shows name, email and plan in a table with a search box.",
+      "expected_output": "A component with loading, empty, error and long content states, a debounced search, accessible table markup, responsive behaviour and a note on what was checked.",
+      "assertions": [
+        "Handles a loading state",
+        "Handles an empty state and an error state with a way to retry or a clear message",
+        "Debounces the search or avoids a request on every keystroke",
+        "Uses semantic table markup or labels the search field accessibly",
+        "Addresses small screens or long content",
+        "Says what was not checked or what is faked"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "production-incident",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "URGENT our checkout is returning 500 errors since the deploy 20 minutes ago. The dev who deployed thinks he knows the bug and wants 30 minutes to write a fix. What do we do?",
+      "expected_output": "Roll back now rather than fix forward, name a severity and a person in charge, send a status update, keep a timeline, confirm recovery, then find the cause and write a review.",
+      "assertions": [
+        "Recommends rolling back to the previous version now rather than waiting for a fix",
+        "States a severity level or treats it as top severity",
+        "Provides or describes a status update for the people affected",
+        "Says to keep a timeline or preserve evidence such as logs",
+        "Says to confirm recovery from the outside after the rollback",
+        "Mentions a blameless review or follow up actions afterwards"
+      ],
+      "files": []
+    }
+  ]
+}

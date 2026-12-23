@@ -1,0 +1,19 @@
+{
+  "skill_name": "backend-build",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write an Express endpoint POST /api/orders/:id/refund that refunds an order through our payment provider and marks it refunded in Postgres.",
+      "expected_output": "A handler that authenticates, validates, checks the caller owns or may refund this order, is safe to repeat, uses a transaction, handles provider failure and logs without secrets.",
+      "assertions": [
+        "Checks the caller is signed in and is allowed to refund this specific order",
+        "Validates the input",
+        "Prevents a double refund when the request is sent twice",
+        "Handles the payment provider being slow or failing, for example with a timeout and a clear error",
+        "Uses parameterised queries or an ORM, not string built SQL",
+        "Mentions tests for the edge cases or lists the cases covered"
+      ],
+      "files": []
+    }
+  ]
+}

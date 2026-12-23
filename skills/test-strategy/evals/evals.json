@@ -1,0 +1,19 @@
+{
+  "skill_name": "test-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have a small SaaS with Stripe subscriptions, a signup flow, and a pricing calculator with discount codes. Zero tests. We have two days. What do we test?",
+      "expected_output": "A risk ranked plan that puts money and sign up first, picks levels per behaviour, fakes Stripe, lists edge cases for the calculator and keeps end to end tests few.",
+      "assertions": [
+        "Ranks what to test by risk, with payments or sign up near the top",
+        "Assigns a test level to each behaviour, with unit tests for the pricing calculator",
+        "Says to fake Stripe or not call the live paid service in tests",
+        "Lists specific edge cases such as rounding, stacked or expired discount codes, or zero and maximum values",
+        "Keeps end to end tests to a small number of key flows",
+        "Says what is left untested given two days"
+      ],
+      "files": []
+    }
+  ]
+}

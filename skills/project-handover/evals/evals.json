@@ -1,0 +1,19 @@
+{
+  "skill_name": "project-handover",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm leaving this project on Friday. It's a Next.js site with a Postgres database on a VPS. The client will keep using it and a new freelancer takes over next month. What should I write down?",
+      "expected_output": "A set of short documents by reader: readme, owner's test guide, runbook, settings and accounts by name, decisions, progress file, with secrets kept out and instructions tested on a clean copy.",
+      "assertions": [
+        "Separates documents for the client from documents for the developer",
+        "Includes a readme with setup and the start command",
+        "Includes a runbook or equivalent covering deploy, backups or common problems",
+        "Lists settings and accounts by name and says secrets must not be written in the documents",
+        "Says to test the instructions by following them on a clean copy",
+        "Includes open items or what is not finished"
+      ],
+      "files": []
+    }
+  ]
+}

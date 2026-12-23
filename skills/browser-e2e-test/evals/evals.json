@@ -1,0 +1,19 @@
+{
+  "skill_name": "browser-e2e-test",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a Playwright test for our login page at /login. Fields are Email and Password and the button says Sign in. After login you land on /dashboard with a heading 'Welcome back'.",
+      "expected_output": "A Playwright test using role and label selectors, condition based waits, a failed login case, screenshots at two sizes and notes on test accounts.",
+      "assertions": [
+        "Uses getByLabel or getByRole style selectors rather than CSS classes",
+        "Asserts the dashboard heading or address after login",
+        "Includes a wrong password case",
+        "Uses no fixed time waits",
+        "Mentions using a test account rather than a real user, or not running against production",
+        "Mentions screenshots or a phone and a desktop size"
+      ],
+      "files": []
+    }
+  ]
+}

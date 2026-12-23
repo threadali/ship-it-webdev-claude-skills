@@ -1,0 +1,19 @@
+{
+  "skill_name": "feature-spec",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A client emailed: 'We need an export button on the orders page so our accountant can get the numbers.' The app is a Django shop admin with about 50,000 orders. Write the spec before we build.",
+      "expected_output": "A one page spec with problem, users, in and out of scope, stories with testable acceptance criteria, edge cases, assumptions and at most three open questions with recommended answers.",
+      "assertions": [
+        "Restates the request and names who will use the export",
+        "Lists what is in scope and what is out of scope",
+        "Writes acceptance criteria that can each pass or fail, such as what happens with zero orders or a very large export",
+        "Covers edge cases such as empty data, large volume, permission or repeat clicks",
+        "Lists open questions, no more than three blocking ones, each with a recommended answer",
+        "Does not start writing implementation code"
+      ],
+      "files": []
+    }
+  ]
+}

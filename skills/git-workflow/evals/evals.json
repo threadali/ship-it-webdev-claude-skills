@@ -1,0 +1,18 @@
+{
+  "skill_name": "git-workflow",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I ran git reset --hard and I think I lost two commits from this morning that were never pushed. Also my working folder usually has three unrelated changes mixed together. Help.",
+      "expected_output": "Recovery through the reflog onto a new branch, then a habit of staging by hunk or file and committing one purpose at a time, with safety rules.",
+      "assertions": [
+        "Uses git reflog to find the lost commits",
+        "Recovers them by creating a branch at the found entry or an equally safe move",
+        "Explains how to split mixed changes, for example with git add -p or staging files by name",
+        "Recommends one purpose per commit or committing after each working step",
+        "Warns against force pushing shared branches or destroying uncommitted work without a backup"
+      ],
+      "files": []
+    }
+  ]
+}

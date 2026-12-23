@@ -1,0 +1,19 @@
+{
+  "skill_name": "deploy-and-rollback",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm about to deploy our Django app to production on a VPS for the first time tonight. There's one migration that drops the old 'legacy_notes' column. What do I do?",
+      "expected_output": "A preflight, an ordered step list with a way back, a backup before the drop, advice to separate the destructive migration, a smoke test and a rollback trigger.",
+      "assertions": [
+        "Requires a database backup before deploying",
+        "Flags the column drop as not reversible and recommends separating it or confirming the code no longer uses it",
+        "Gives ordered deploy steps",
+        "Includes a smoke test on the live site after deploy",
+        "Includes a rollback plan or trigger",
+        "Mentions checking settings or secrets for the production environment without printing values"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "website-launch-checklist",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We're launching a redesigned site on Monday. Same domain, but the URL structure changes from /services/plumbing.html to /plumbing/. The staging site is at staging.example.com. What do we need to check so we don't lose our Google traffic?",
+      "expected_output": "A launch plan with a baseline of old addresses, a one to one permanent redirect map, a staging leftovers check for noindex and canonicals, tracking and form checks, and a four week watch.",
+      "assertions": [
+        "Requires a redirect map from every old address to its closest new page with permanent redirects",
+        "Warns against redirecting everything to the home page",
+        "Checks for noindex, robots.txt blocks or canonicals left from staging",
+        "Includes analytics or conversion tracking and form checks",
+        "Includes taking a baseline of the old site and watching traffic after launch",
+        "Does not promise rankings will hold"
+      ],
+      "files": []
+    }
+  ]
+}
