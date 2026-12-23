@@ -56,10 +56,10 @@ def main():
         if not os.path.isfile(path):
             print("Cannot find " + path)
             return 2
-    want, want_empty, _ = read_keys(args.example)
+    want, _, _ = read_keys(args.example)
     have, have_empty, dupes = read_keys(args.env)
     missing = [k for k in want if k not in have]
-    blank = [k for k in want if k in have and k in have_empty and k not in want_empty]
+    blank = [k for k in want if k in have_empty]
     extra = [k for k in have if k not in want]
     fail = False
 
