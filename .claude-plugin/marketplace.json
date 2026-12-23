@@ -17,7 +17,7 @@
         "name": "Ali Sheikh",
         "url": "https://rankarrow.com"
       },
-      "homepage": "https://github.com/threadali/ship-it-webdev-claude-skills",
+      "homepage": "https://github.com/threadali/claude-web-dev",
       "license": "MIT",
       "category": "development",
       "keywords": ["web development", "claude skills", "claude code", "agent skills", "subagents", "frontend", "backend", "code review", "debugging", "testing", "playwright", "end to end testing", "tdd", "spec driven development", "api design", "database design", "database migration", "dependency upgrade", "ci cd", "github actions", "monitoring", "refactoring", "git workflow", "release management", "changelog", "deployment", "rollback", "website launch checklist", "incident response"]

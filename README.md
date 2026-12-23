@@ -27,13 +27,13 @@ Claude Code skills for web development that take a website or a web app from a r
 In Claude Code run
 
 ```
-/plugin marketplace add threadali/ship-it-webdev-claude-skills
+/plugin marketplace add threadali/claude-web-dev
 /plugin install ship-it-webdev@ship-it-webdev
 ```
 
 Then just ask. "Review this pull request before I merge it", "Why does checkout fail only in production" or "Run a launch check on example.com". Claude picks the right web development skill by itself. You can also call one by name, for example `/ship-it-webdev:pull-request-review`.
 
-Already use the [Rank Arrow marketplace](https://github.com/threadali/rankarrow-claude-skills)? Then one line is enough.
+Already use the [Rank Arrow marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
 
 ```
 /plugin install ship-it-webdev@rankarrow
@@ -42,10 +42,10 @@ Already use the [Rank Arrow marketplace](https://github.com/threadali/rankarrow-
 Prefer plain files? Copy the skills and agents into your Claude folder instead. This works in macOS, Linux and Git Bash on Windows.
 
 ```
-git clone https://github.com/threadali/ship-it-webdev-claude-skills
+git clone https://github.com/threadali/claude-web-dev
 mkdir -p ~/.claude/skills ~/.claude/agents
-cp -r ship-it-webdev-claude-skills/skills/* ~/.claude/skills/
-cp ship-it-webdev-claude-skills/agents/*.md ~/.claude/agents/
+cp -r claude-web-dev/skills/* ~/.claude/skills/
+cp claude-web-dev/agents/*.md ~/.claude/agents/
 ```
 
 <details>
@@ -208,25 +208,25 @@ Yes. Everything here is under the MIT licence. You only need your own Claude pla
 
 ## More Claude skills from Rank Arrow
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/rankarrow-claude-skills).
+All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
-| [Pixel Perfect](https://github.com/threadali/pixel-perfect-design-claude-skills) | Design |
-| [Fast Lane](https://github.com/threadali/fast-lane-performance-claude-skills) | Web performance and Core Web Vitals |
-| [Locked Down](https://github.com/threadali/locked-down-security-claude-skills) | Security |
-| [Page One](https://github.com/threadali/page-one-seo-claude-skills) | SEO audits, keyword research, topical maps and content briefs |
-| [Answerable](https://github.com/threadali/answerable-aeo-claude-skills) | Getting cited by ChatGPT, Perplexity and Google AI Overviews |
-| [SEO Agency Autopilot](https://github.com/threadali/seo-agency-autopilot-claude-skills) | Running an SEO agency day to day |
-| [Converted](https://github.com/threadali/converted-cro-claude-skills) | Conversion rate optimisation |
-| [Measured](https://github.com/threadali/measured-analytics-claude-skills) | Analytics and tracking |
-| [Human Touch](https://github.com/threadali/human-touch-copywriting-claude-skills) | Copywriting that reads like a person |
-| [Click Magnet](https://github.com/threadali/click-magnet-ads-claude-skills) | Paid ads |
-| [Feed Worthy](https://github.com/threadali/feed-worthy-social-claude-skills) | Social media content |
-| [Inbox Ready](https://github.com/threadali/inbox-ready-email-claude-skills) | Email marketing |
-| [Press Worthy](https://github.com/threadali/press-worthy-pr-claude-skills) | Digital PR and earned coverage |
-| [Pipeline Full](https://github.com/threadali/pipeline-full-sales-claude-skills) | Sales |
-| [Scroll Stopper](https://github.com/threadali/scroll-stopper-video-claude-skills) | Short video |
+| [Pixel Perfect](https://github.com/threadali/claude-design-skills) | Design |
+| [Fast Lane](https://github.com/threadali/claude-page-speed) | Web performance and Core Web Vitals |
+| [Locked Down](https://github.com/threadali/claude-website-security) | Security |
+| [Page One](https://github.com/threadali/claude-seo-skills) | SEO audits, keyword research, topical maps and content briefs |
+| [Answerable](https://github.com/threadali/claude-aeo) | Getting cited by ChatGPT, Perplexity and Google AI Overviews |
+| [SEO Agency Autopilot](https://github.com/threadali/claude-seo-agency) | Running an SEO agency day to day |
+| [Converted](https://github.com/threadali/claude-cro) | Conversion rate optimisation |
+| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and tracking |
+| [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
+| [Click Magnet](https://github.com/threadali/claude-ads-skills) | Paid ads |
+| [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
+| [Inbox Ready](https://github.com/threadali/claude-email-marketing) | Email marketing |
+| [Press Worthy](https://github.com/threadali/claude-digital-pr) | Digital PR and earned coverage |
+| [Pipeline Full](https://github.com/threadali/claude-sales-skills) | Sales |
+| [Scroll Stopper](https://github.com/threadali/claude-video-skills) | Short video |
 
 ## Why I built this
 
