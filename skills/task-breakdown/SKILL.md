@@ -61,6 +61,9 @@ A plan is good when any single step can be finished, checked and committed in on
 5. What is out of this plan.
 6. Open questions, three at most, each with the recommended answer.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `feature-spec` comes before this. `thin-slice-build` carries the plan out. `architecture-decision` settles the unknowns that are design choices.
 

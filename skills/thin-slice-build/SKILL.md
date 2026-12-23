@@ -66,6 +66,9 @@ Big changes that only work at the end rarely work at the end. This skill keeps t
 5. What is next and what needs the owner.
 6. How to start it and what to try.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `task-breakdown` supplies the slices. `frontend-build` and `backend-build` for the work inside a slice. `verify-before-done` before you report. `git-workflow` for the commits.
 

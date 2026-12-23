@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+TERMS = {"timeout-minutes", "continue-on-error", "pip-audit"}  # tool words that look like skill names
 errors = []
 
 
@@ -145,6 +146,13 @@ def main():
             fail("skills/" + folder.name, "has no SKILL.md")
             continue
         skills[folder.name] = check_described(skill, folder.name)
+        triggers = folder / "evals" / "triggers.json"
+        if not triggers.is_file():
+            fail("skills/" + folder.name, "has no evals/triggers.json")
+        else:
+            data = json.loads(read(triggers))
+            if len(data.get("should_trigger", [])) < 5 or len(data.get("should_not_trigger", [])) < 3:
+                fail(rel(triggers), "needs 5 phrases that should trigger and 3 that should not")
         for m in re.finditer(r"python (scripts/[a-z_]+\.py)", skills[folder.name]):
             script = folder / m.group(1)
             if not script.is_file():
@@ -168,7 +176,8 @@ def main():
 
     docs = [ROOT / "README.md"] + sorted((ROOT / "docs").glob("*.md"))
     pages = docs + [ROOT / "skills" / n / "SKILL.md" for n in skills] + [ROOT / "agents" / (n + ".md") for n in agents]
-    known = set(skills) | set(agents) | {plugin.get("name", "")}
+    pages += sorted((ROOT / "skills").glob("*/references/*.md"))
+    known = set(skills) | set(agents) | {plugin.get("name", "")} | TERMS
     for path in pages:
         check_copy(path)
         check_links(path)
@@ -195,7 +204,7 @@ def main():
     for f in tracked:
         if re.search(r"(^|/)\.env($|\.)", f) and not f.endswith(".env.example"):
             fail(f, "is a settings file that git can see")
-        if f == "STATUS.md" or f.startswith("OWNER-") or f.startswith("tmp/"):
+        if f in ("STATUS.md", "GITHUB-APPLY.md") or f.startswith("OWNER-") or f.startswith("tmp/"):
             fail(f, "is an owner only file that git can see")
         if f.endswith((".png", ".jpg", ".gif", ".ico")):
             continue

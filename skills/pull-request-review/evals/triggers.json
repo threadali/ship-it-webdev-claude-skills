@@ -1,0 +1,24 @@
+{
+  "skill_name": "pull-request-review",
+  "should_trigger": [
+    "review this pull request before I merge",
+    "code review my changes",
+    "check this diff for security problems",
+    "Claude wrote this code, can you audit it",
+    "give me feedback on this function"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the pull request description",
+      "goes_to": "git-workflow"
+    },
+    {
+      "phrase": "this code throws an error, fix it",
+      "goes_to": "debug-and-fix"
+    },
+    {
+      "phrase": "refactor this function",
+      "goes_to": "safe-refactor"
+    }
+  ]
+}

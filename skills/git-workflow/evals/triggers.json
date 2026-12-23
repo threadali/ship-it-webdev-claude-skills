@@ -1,0 +1,24 @@
+{
+  "skill_name": "git-workflow",
+  "should_trigger": [
+    "write a commit message for these changes",
+    "I have a merge conflict in package-lock.json",
+    "I ran git reset --hard and lost my work",
+    "split this big change into clean commits",
+    "write the pull request description"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "review this pull request",
+      "goes_to": "pull-request-review"
+    },
+    {
+      "phrase": "tag version 2.0 and write the changelog",
+      "goes_to": "release-checklist"
+    },
+    {
+      "phrase": "set up a pipeline for pull requests",
+      "goes_to": "ci-pipeline"
+    }
+  ]
+}

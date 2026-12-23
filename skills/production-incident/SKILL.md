@@ -85,6 +85,9 @@ After the incident
 1. The review with the sections above.
 2. The action list with owners and dates.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `deploy-and-rollback` for the rollback steps. `debug-and-fix` once service is restored. `database-migration` when data must be repaired. A break in belongs with the Locked Down security set.
 

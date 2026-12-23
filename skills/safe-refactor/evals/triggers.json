@@ -1,0 +1,24 @@
+{
+  "skill_name": "safe-refactor",
+  "should_trigger": [
+    "refactor this 300 line function",
+    "clean up this file without breaking anything",
+    "move this legacy PHP site to Laravel piece by piece",
+    "remove the duplication in these three components",
+    "pay down the tech debt in the billing module"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "update our npm packages",
+      "goes_to": "dependency-upgrade"
+    },
+    {
+      "phrase": "fix the bug in this function",
+      "goes_to": "debug-and-fix"
+    },
+    {
+      "phrase": "review my refactor",
+      "goes_to": "pull-request-review"
+    }
+  ]
+}

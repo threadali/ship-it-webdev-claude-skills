@@ -78,6 +78,9 @@ Never send everything to the home page. Search engines treat that as missing pag
 5. What a person must still test by hand.
 6. The watch plan for the next four weeks and the baseline numbers.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `deploy-and-rollback` for the switch itself. `browser-e2e-test` for the forms and flows. `project-handover` for what the client receives. Deeper search work belongs to the Page One set and page speed to the Fast Lane set.
 

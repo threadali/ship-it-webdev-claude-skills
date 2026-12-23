@@ -1,0 +1,24 @@
+{
+  "skill_name": "verify-before-done",
+  "should_trigger": [
+    "is it done",
+    "did you actually test it",
+    "prove that the fix works",
+    "check everything before we open the pull request",
+    "tests pass but does the app really run"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write tests for this feature",
+      "goes_to": "test-strategy"
+    },
+    {
+      "phrase": "review my code",
+      "goes_to": "pull-request-review"
+    },
+    {
+      "phrase": "run a go live check on the new site",
+      "goes_to": "website-launch-checklist"
+    }
+  ]
+}

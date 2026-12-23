@@ -65,6 +65,9 @@ Each release is safe to roll back to the one before it.
 5. What to check afterwards, with the queries.
 6. What needs the owner. Backups, the window, the final drop.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `backend-build` for the code side. `deploy-and-rollback` for the release order. `release-checklist` before it goes out. `architecture-decision` when the change is really a redesign.
 

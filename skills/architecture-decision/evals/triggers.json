@@ -1,0 +1,24 @@
+{
+  "skill_name": "architecture-decision",
+  "should_trigger": [
+    "should we use Next.js or Astro for this marketing site",
+    "which database should I pick for a small SaaS",
+    "write an ADR for moving from a VPS to a managed host",
+    "monolith or microservices for a team of three",
+    "compare Vercel, Netlify and a VPS for this project"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "design the tables for orders and customers",
+      "goes_to": "database-design"
+    },
+    {
+      "phrase": "deploy this to Vercel",
+      "goes_to": "deploy-and-rollback"
+    },
+    {
+      "phrase": "upgrade us from Next 14 to 15",
+      "goes_to": "dependency-upgrade"
+    }
+  ]
+}

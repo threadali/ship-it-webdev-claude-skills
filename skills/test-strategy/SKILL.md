@@ -76,6 +76,9 @@ Tests exist so you can change code without fear. A suite earns that trust when i
 4. The result of the run, with numbers.
 5. What is still untested and why that is acceptable or not.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `browser-e2e-test` for the browser flows. `debug-and-fix` for the failing test first. `verify-before-done` for the step after the suite is green. `safe-refactor` when old code must be pinned first.
 

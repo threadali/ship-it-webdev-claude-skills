@@ -57,6 +57,9 @@ Changing code you do not understand is how small jobs become long ones. This ski
 8. Where your change should go and what it will touch.
 9. Questions for the person who knows the project.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `debug-and-fix` once you know where to look. `safe-refactor` before reshaping what you found. `project-handover` turns the map into lasting documents.
 

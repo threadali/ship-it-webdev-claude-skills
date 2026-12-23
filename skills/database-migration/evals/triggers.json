@@ -1,0 +1,24 @@
+{
+  "skill_name": "database-migration",
+  "should_trigger": [
+    "add a column to the live orders table without downtime",
+    "write a migration to rename this column safely",
+    "backfill the new status field for two million rows",
+    "my migration failed halfway in production",
+    "add an index to a big table without locking it"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "design the schema for a new app",
+      "goes_to": "database-design"
+    },
+    {
+      "phrase": "migrate the site to a new domain",
+      "goes_to": "website-launch-checklist"
+    },
+    {
+      "phrase": "move this legacy app to a new framework",
+      "goes_to": "safe-refactor"
+    }
+  ]
+}

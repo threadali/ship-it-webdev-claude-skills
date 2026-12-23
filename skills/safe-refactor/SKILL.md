@@ -60,6 +60,9 @@ A refactor is finished when the code is easier to work with and nobody who uses 
 5. What was found and left alone, such as bugs and dead code.
 6. What is next, if anything.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `codebase-onboarding` before working in unfamiliar code. `test-strategy` for the pinning tests. `database-migration` when the data shape must change too. `pull-request-review` on the result.
 

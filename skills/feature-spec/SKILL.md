@@ -67,6 +67,9 @@ Each criterion is one sentence that can pass or fail. If nobody could write a te
 7. Open questions with what each changes and the recommended answer.
 8. Size guess as small, medium or large with the reason.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `task-breakdown` turns the spec into steps. `architecture-decision` when the spec needs a new stack or service. `api-contract` when two sides must agree on data.
 

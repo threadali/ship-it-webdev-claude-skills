@@ -1,0 +1,24 @@
+{
+  "skill_name": "browser-e2e-test",
+  "should_trigger": [
+    "write Playwright tests for the signup flow",
+    "test the checkout in a real browser and send me screenshots",
+    "run a smoke test on the staging site",
+    "my Playwright test is flaky, it fails one run in five",
+    "check the contact form still works after my change"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write unit tests for the price calculation",
+      "goes_to": "test-strategy"
+    },
+    {
+      "phrase": "run a launch check on example.com before we go live",
+      "goes_to": "website-launch-checklist"
+    },
+    {
+      "phrase": "the page is blank and the console shows a TypeError",
+      "goes_to": "debug-and-fix"
+    }
+  ]
+}

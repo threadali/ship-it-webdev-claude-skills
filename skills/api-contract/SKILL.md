@@ -64,6 +64,9 @@ When the two sides of an app agree on the data first, they can build at the same
 6. The same contract as an OpenAPI file when the project uses one.
 7. Open questions with the recommended answer.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `backend-build` builds to the contract. `frontend-build` builds the screens against a fake of it. `test-strategy` adds the contract checks. `architecture-decision` for bigger choices such as REST or GraphQL.
 

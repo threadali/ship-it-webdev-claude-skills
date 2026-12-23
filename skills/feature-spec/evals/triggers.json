@@ -1,0 +1,24 @@
+{
+  "skill_name": "feature-spec",
+  "should_trigger": [
+    "write a spec for a password reset feature",
+    "the client wants customers to reschedule bookings, scope it",
+    "turn this ticket into user stories with acceptance criteria",
+    "write a PRD for the new dashboard",
+    "this request is vague, what exactly should we build"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "break this spec into tasks",
+      "goes_to": "task-breakdown"
+    },
+    {
+      "phrase": "build the password reset feature",
+      "goes_to": "thin-slice-build"
+    },
+    {
+      "phrase": "design the API for password reset",
+      "goes_to": "api-contract"
+    }
+  ]
+}

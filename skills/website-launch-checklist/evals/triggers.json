@@ -1,0 +1,24 @@
+{
+  "skill_name": "website-launch-checklist",
+  "should_trigger": [
+    "run a launch check on example.com",
+    "we go live with the redesign on Friday, what should we check",
+    "build a redirect map for the migration to the new domain",
+    "traffic dropped after we launched the new site",
+    "pre launch checklist for a WordPress site"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "deploy the new version of the app",
+      "goes_to": "deploy-and-rollback"
+    },
+    {
+      "phrase": "do a full SEO audit of my site",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "the site is down",
+      "goes_to": "production-incident"
+    }
+  ]
+}

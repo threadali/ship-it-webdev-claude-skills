@@ -1,0 +1,24 @@
+{
+  "skill_name": "deploy-and-rollback",
+  "should_trigger": [
+    "deploy this to production",
+    "push the new version live and check it works",
+    "the deploy failed, how do I roll back",
+    "check that production has all the environment variables it needs",
+    "write the deploy steps for our VPS with a rollback plan"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "what version number should this release be",
+      "goes_to": "release-checklist"
+    },
+    {
+      "phrase": "the site is down after last night",
+      "goes_to": "production-incident"
+    },
+    {
+      "phrase": "set up GitHub Actions to run tests",
+      "goes_to": "ci-pipeline"
+    }
+  ]
+}

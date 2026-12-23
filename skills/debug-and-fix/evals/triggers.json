@@ -1,0 +1,24 @@
+{
+  "skill_name": "debug-and-fix",
+  "should_trigger": [
+    "checkout fails only in production, why",
+    "here is a stack trace, what is wrong",
+    "this worked yesterday and now the page is blank",
+    "fix this failing test",
+    "I tried to fix this bug twice and it keeps coming back"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "the site is down right now and customers are complaining",
+      "goes_to": "production-incident"
+    },
+    {
+      "phrase": "review this diff for bugs before I merge",
+      "goes_to": "pull-request-review"
+    },
+    {
+      "phrase": "the pipeline is red on GitHub Actions",
+      "goes_to": "ci-pipeline"
+    }
+  ]
+}

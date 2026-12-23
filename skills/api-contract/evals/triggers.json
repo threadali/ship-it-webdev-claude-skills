@@ -1,0 +1,24 @@
+{
+  "skill_name": "api-contract",
+  "should_trigger": [
+    "design the API for our booking app before we start coding",
+    "write an OpenAPI spec for these endpoints",
+    "frontend and backend keep disagreeing on the response shape, can we agree a contract",
+    "what should the error format and pagination look like for this REST API",
+    "review my API design, it feels inconsistent"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "build the POST /orders endpoint",
+      "goes_to": "backend-build"
+    },
+    {
+      "phrase": "the API returns 500 on some requests, find out why",
+      "goes_to": "debug-and-fix"
+    },
+    {
+      "phrase": "write tests for the orders API",
+      "goes_to": "test-strategy"
+    }
+  ]
+}

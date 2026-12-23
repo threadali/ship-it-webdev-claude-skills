@@ -84,6 +84,9 @@ Branch from the released version, not from the main line. Make the smallest fix.
 5. The rollback plan.
 6. What needs approval.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `git-workflow` for commit messages the script can read. `deploy-and-rollback` to put the release live. `verify-before-done` on the release candidate. `production-incident` if it goes wrong.
 

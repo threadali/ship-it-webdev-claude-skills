@@ -1,0 +1,24 @@
+{
+  "skill_name": "backend-build",
+  "should_trigger": [
+    "build an endpoint that saves the contact form",
+    "add a webhook handler for the payment provider",
+    "write a background job that sends the reminder emails",
+    "implement the server action for updating a profile",
+    "add a login flow to this Express app"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "design the API before we build it",
+      "goes_to": "api-contract"
+    },
+    {
+      "phrase": "this query takes four seconds",
+      "goes_to": "database-design"
+    },
+    {
+      "phrase": "review my endpoint before I merge",
+      "goes_to": "pull-request-review"
+    }
+  ]
+}

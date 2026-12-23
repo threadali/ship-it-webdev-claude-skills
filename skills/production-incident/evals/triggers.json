@@ -1,0 +1,24 @@
+{
+  "skill_name": "production-incident",
+  "should_trigger": [
+    "the site is down",
+    "customers say checkout is broken since the deploy",
+    "write a post mortem for last night's outage",
+    "we think the site was hacked, what do we do first",
+    "draft a status update for customers about the outage"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "this test fails on my machine",
+      "goes_to": "debug-and-fix"
+    },
+    {
+      "phrase": "set up alerts so we hear about outages",
+      "goes_to": "monitoring-and-logging"
+    },
+    {
+      "phrase": "plan the rollback for tomorrow's deploy",
+      "goes_to": "deploy-and-rollback"
+    }
+  ]
+}

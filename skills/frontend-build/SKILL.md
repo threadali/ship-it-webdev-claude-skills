@@ -72,6 +72,9 @@ A screen is done when it survives real people. Slow connections, empty accounts,
 5. What is faked or not wired yet.
 6. Open questions.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `api-contract` for the data shape. `browser-e2e-test` to prove the flow. `verify-before-done` before reporting. Visual design choices belong to the Pixel Perfect set and page speed work to the Fast Lane set.
 

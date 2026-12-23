@@ -70,6 +70,9 @@ Server code fails in the cases nobody typed into the demo. The same request twic
 5. What is faked.
 6. Risks and open questions.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `api-contract` comes first. `database-migration` for schema changes. `test-strategy` for the tests. `pull-request-review` before merge. A full security review belongs to the Locked Down set.
 

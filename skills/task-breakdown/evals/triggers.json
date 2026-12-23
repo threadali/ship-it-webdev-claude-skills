@@ -1,0 +1,24 @@
+{
+  "skill_name": "task-breakdown",
+  "should_trigger": [
+    "break this feature into tasks",
+    "make an implementation plan for the spec",
+    "estimate how long this will take",
+    "turn this into tickets for two developers",
+    "this task is too big, split it up"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the spec first",
+      "goes_to": "feature-spec"
+    },
+    {
+      "phrase": "start building it",
+      "goes_to": "thin-slice-build"
+    },
+    {
+      "phrase": "plan what to test",
+      "goes_to": "test-strategy"
+    }
+  ]
+}

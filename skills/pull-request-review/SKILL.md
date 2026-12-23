@@ -64,6 +64,9 @@ State where, what happens, how to trigger it and what to do instead. For example
 4. Questions.
 5. What you ran and what you did not check.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `git-workflow` for the pull request itself. `debug-and-fix` when a finding needs tracing. `test-strategy` for missing tests. `verify-before-done` for the author before asking for review.
 

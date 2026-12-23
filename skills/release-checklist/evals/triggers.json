@@ -1,0 +1,24 @@
+{
+  "skill_name": "release-checklist",
+  "should_trigger": [
+    "prepare release 1.5",
+    "what should the next version number be",
+    "write the changelog for this release",
+    "are we ready to ship this build",
+    "we need a hotfix release today"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "deploy the release to production",
+      "goes_to": "deploy-and-rollback"
+    },
+    {
+      "phrase": "write a commit message",
+      "goes_to": "git-workflow"
+    },
+    {
+      "phrase": "check the new website before it goes live",
+      "goes_to": "website-launch-checklist"
+    }
+  ]
+}

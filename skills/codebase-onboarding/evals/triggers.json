@@ -1,0 +1,24 @@
+{
+  "skill_name": "codebase-onboarding",
+  "should_trigger": [
+    "I just inherited this repo, explain how it works",
+    "where is the order email sent from in this codebase",
+    "give me a map of this project before I change anything",
+    "onboard me to this legacy PHP app",
+    "how does a request get from the form to the database here"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a README for this project",
+      "goes_to": "project-handover"
+    },
+    {
+      "phrase": "clean up this messy module",
+      "goes_to": "safe-refactor"
+    },
+    {
+      "phrase": "why does this function throw an error",
+      "goes_to": "debug-and-fix"
+    }
+  ]
+}

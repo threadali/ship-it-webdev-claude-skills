@@ -66,6 +66,9 @@ These are starting points. The needs win when they disagree.
 
 Save it as `docs/decisions/0001-short-title.md` or in the project's own decisions file.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `feature-spec` supplies the needs. `api-contract` and `database-migration` carry the decision into the build. `task-breakdown` plans the spike.
 

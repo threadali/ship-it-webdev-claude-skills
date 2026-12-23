@@ -1,0 +1,24 @@
+{
+  "skill_name": "thin-slice-build",
+  "should_trigger": [
+    "build an MVP for a booking app",
+    "implement this feature from the plan",
+    "scaffold a new project for this idea",
+    "we have been coding for a week and nothing runs yet",
+    "start building the dashboard"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the spec for the dashboard",
+      "goes_to": "feature-spec"
+    },
+    {
+      "phrase": "build just the pricing page",
+      "goes_to": "frontend-build"
+    },
+    {
+      "phrase": "which stack should we use for the MVP",
+      "goes_to": "architecture-decision"
+    }
+  ]
+}

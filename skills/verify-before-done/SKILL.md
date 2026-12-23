@@ -67,6 +67,9 @@ A clear "not yet, and here is why" is worth more than a hopeful "done".
 6. How to try it. The start command, the address, the login and what to click.
 7. Open questions.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `browser-e2e-test` for the real action in a browser. `test-strategy` for the checks themselves. `pull-request-review` after this, not instead of it. `project-handover` when the work leaves your hands.
 

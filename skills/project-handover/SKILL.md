@@ -68,6 +68,9 @@ A project is only as good as the next person's first hour with it. This skill wr
 5. Open questions with the recommended answer for each.
 6. For the owner, the address, the login, the one command that starts it, and what to try first.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `verify-before-done` comes just before this. `codebase-onboarding` is the same job from the receiving side. `release-checklist` for the changelog. `deploy-and-rollback` supplies the runbook steps.
 

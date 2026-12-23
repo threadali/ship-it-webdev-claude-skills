@@ -65,6 +65,9 @@ Run `git status` and `git log --oneline -10` before anything else. Decide from w
 4. Anything left uncommitted or unpushed and why.
 5. For a pull request, the title and the full description.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `thin-slice-build` produces the steps worth committing. `pull-request-review` reads the result. `release-checklist` turns commits into a version and a changelog.
 

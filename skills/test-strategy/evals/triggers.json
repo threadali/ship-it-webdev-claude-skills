@@ -1,0 +1,24 @@
+{
+  "skill_name": "test-strategy",
+  "should_trigger": [
+    "write tests for this module",
+    "what should we test for the checkout",
+    "add test coverage to the pricing code",
+    "how do I mock the payment provider in tests",
+    "our test suite is slow and flaky"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write Playwright tests for the login page",
+      "goes_to": "browser-e2e-test"
+    },
+    {
+      "phrase": "run tests on every pull request",
+      "goes_to": "ci-pipeline"
+    },
+    {
+      "phrase": "is this really done, did you test it",
+      "goes_to": "verify-before-done"
+    }
+  ]
+}

@@ -64,6 +64,9 @@ Guessing feels fast and is slow. Each guess that does not work leaves the code a
 6. The same mistake elsewhere, if any.
 7. What you could not confirm.
 
+## Worked example
+A full worked example with the input and the finished output is in [references/example.md](references/example.md). Read it before you write your first answer with this skill and match its level of detail.
+
 ## Related skills
 `codebase-onboarding` when the code is unfamiliar. `test-strategy` for the guard test. `production-incident` when the bug is live and hurting users right now. `verify-before-done` before you report it fixed.
 

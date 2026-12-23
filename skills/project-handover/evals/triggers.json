@@ -1,0 +1,24 @@
+{
+  "skill_name": "project-handover",
+  "should_trigger": [
+    "write a README for this project",
+    "I am leaving the team, write handover notes",
+    "document how to run and deploy this app",
+    "write a runbook for backups and common problems",
+    "I have to stop for today, write down where things stand"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "explain this codebase to me",
+      "goes_to": "codebase-onboarding"
+    },
+    {
+      "phrase": "write release notes for version 1.5",
+      "goes_to": "release-checklist"
+    },
+    {
+      "phrase": "write the spec for this feature",
+      "goes_to": "feature-spec"
+    }
+  ]
+}
